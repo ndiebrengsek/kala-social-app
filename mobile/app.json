@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Kala",
+    "slug": "kala",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D9488"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.kala.mobile",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Kala membutuhkan akses kamera untuk mengambil foto momen.",
+        "NSPhotoLibraryUsageDescription": "Kala membutuhkan akses galeri untuk membagikan foto ke lingkaranmu.",
+        "NSLocationWhenInUseUsageDescription": "Kala menggunakan lokasi saat kamu melakukan check-in tempat."
+      }
+    },
+    "android": {
+      "package": "app.kala.mobile",
+      "versionCode": 1,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#0D9488",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Izinkan Kala mengakses galeri fotomu untuk membagikan momen.",
+          "cameraPermission": "Izinkan Kala mengakses kamera untuk mengambil foto momen."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Izinkan Kala mengakses lokasimu untuk fitur check-in tempat."
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
